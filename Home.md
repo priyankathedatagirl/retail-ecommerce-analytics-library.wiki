@@ -1,3 +1,4 @@
+![Retail Analytics Lab](https://raw.githubusercontent.com/priyankathedatagirl/retail-ecommerce-analytics-library/main/assets/retail_analytics_lab_wiki_banner.png)
 Welcome to my Data Analyst Use Case Library!
 
 This Wiki documents real-world business challenges in the retail and e-commerce industry and explores how data analysis can help businesses make better decisions.
