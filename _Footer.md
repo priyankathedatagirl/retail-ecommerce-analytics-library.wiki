@@ -1,18 +1,22 @@
 
 ---
 
-## 🌿 Connect With Me
+![Retail Analytics Lab Footer](https://raw.githubusercontent.com/priyankathedatagirl/retail-ecommerce-analytics-library/main/assets/retail_analytics_lab_wiki_footer.png)
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-355C48?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/priyankataklikar> )
-
-[![GitHub](https://img.shields.io/badge/GITHUB-Explore-25352D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/priyankathedatagirl)
+<p align="center">
 
 ---
 
-### RETAIL ANALYTICS LAB
+<h2 align="center">🌿 Connect With Me</h2>
 
-*Turning business questions into data-driven decisions.*
-
-*An independent learning and portfolio project | 2026*
-
----
+<p align="center">
+  <a href="www.linkedin.com/in/priyankataklikar">
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-355C48?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/priyankathedatagirl">
+    <img src="https://img.shields.io/badge/GITHUB-EXPLORE-25352D?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="YOUR_PORTFOLIO_URL">
+    <img src="https://img.shields.io/badge/MY_PORTFOLIO-VISIT-B76E4D?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+</p>
