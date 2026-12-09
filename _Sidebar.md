@@ -2,8 +2,8 @@
 
 **Product Returns Analysis**
 
-- [[Case Study Overview](https://github.com/priyankathedatagirl/retail-ecommerce-analytics-library/wiki/_Sidebar/Case-Study-01---Product-Returns-Analysis)](Case-Study-01---Product-Returns-Analysis)
-- [[Stakeholder Analysis](https://github.com/priyankathedatagirl/retail-ecommerce-analytics-library/wiki/_Sidebar/Stakeholder-Analysis---Product-Returns)](Stakeholder-Analysis---Product-Returns)
+- [[Case Study Overview](https://github.com/priyankathedatagirl/retail-ecommerce-analytics-library/wiki/_Sidebar/Case-Study-01---Product-Returns-Analysis)](Case-Study-01-Product-Returns-Analysis)
+- [[Stakeholder Analysis](https://github.com/priyankathedatagirl/retail-ecommerce-analytics-library/wiki/_Sidebar/Stakeholder-Analysis---Product-Returns)](Stakeholder-Analysis-Product-Returns)
 - [[Research & References](https://github.com/priyankathedatagirl/retail-ecommerce-analytics-library/wiki/_Sidebar/Research-%26-References---Product-Returns)](Research-%26-References---Product-Returns)
 
 ---
