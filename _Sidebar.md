@@ -1,6 +1,6 @@
 # 🛍️ RETAIL ANALYTICS LAB
 
-[[🏠 HOME](https://github.com/priyankathedatagirl/retail-ecommerce-analytics-library/wiki)](https://github.com/priyankathedatagirl/retail-ecommerce-analytics-library/wiki)
+[🏠 HOME](https://github.com/priyankathedatagirl/retail-ecommerce-analytics-library/wiki)
 
 ---
 
